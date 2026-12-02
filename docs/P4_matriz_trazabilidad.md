@@ -19,4 +19,4 @@
 | RQ-02 | 100 → 90 y 101 → 91 | test_umbral, test_mayor | [2016426] | #2 | Ambas aprueban → validado | INC-01 (cerrada) |
 | RQ-03 | -1 → ValueError | test_negativo | [2016426] | #2 | Aprobado → validado | — |
 
-Enlaces: Ejecución #1: [[ENLACE](https://github.com/MarianaYucra/lab10-calidad/actions/runs/46993926061")] · Ejecución #2: [[ENLACE](https://github.com/MarianaYucra/lab10-calidad/actions/runs/46988493772)]
+Enlaces: Ejecución #1: [[ENLACE](https://github.com/MarianaYucra/lab10-calidad/actions/runs/46988493772)] · Ejecución #2: [[ENLACE](https://github.com/MarianaYucra/lab10-calidad/actions/runs/46993926061")]
